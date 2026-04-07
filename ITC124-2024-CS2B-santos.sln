@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "ITC124-2024-CS2B-santos", "ITC124-2024-CS2B-santos\ITC124-2024-CS2B-santos.vbproj", "{923184A0-C59D-43BD-BF0B-F7B7623D7A03}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{923184A0-C59D-43BD-BF0B-F7B7623D7A03}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{923184A0-C59D-43BD-BF0B-F7B7623D7A03}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{923184A0-C59D-43BD-BF0B-F7B7623D7A03}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{923184A0-C59D-43BD-BF0B-F7B7623D7A03}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1F44AA74-C67F-48C2-BAB1-6CB3C39909E5}
+	EndGlobalSection
+EndGlobal
